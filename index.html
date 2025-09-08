@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Атлас профессий ПАО Северсталь</title>
+    <style>
+        /* Корпоративные цвета Северстали: синий (#003366), красный (#CC0000), белый (#FFFFFF), серый (#CCCCCC) */
+        body {
+            font-family: Arial, sans-serif; /* Простой шрифт, похожий на корпоративный */
+            background-color: #FFFFFF; /* Белый фон */
+            color: #003366; /* Синий текст */
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #003366; /* Синий фон заголовка */
+            color: #FFFFFF; /* Белый текст */
+            text-align: center;
+            padding: 20px;
+        }
+        .logo {
+            width: 150px; /* Размер логотипа */
+            height: auto;
+        }
+        h1 {
+            font-size: 2em; /* Размер заголовка */
+            margin: 10px 0;
+        }
+        .intro {
+            text-align: center;
+            padding: 20px;
+            background-color: #CCCCCC; /* Серый фон для введения */
+        }
+        .professions {
+            max-width: 900px;
+			margin: 20px auto;
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+			gap: 15px;
+			padding: 0 10px 40px;
+        }
+        .profession-link {
+            background-color: #CC0000;
+			color: #FFFFFF;
+			text-decoration: none;
+			padding: 14px 12px;
+			border-radius: 8px;
+			font-weight: 700;
+			text-align: center;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			user-select: none;
+			transition: background-color 0.3s ease;
+			min-height: 70px;
+			line-height: 1.2;
+        }
+        .profession-link:hover,
+		.profession-link:focus {
+			background-color: #990000;
+		}
+        footer {
+            background-color: #003366;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+		table {
+			width: 70%;
+			margin: 0 auto;
+			border-collapse: separate;
+    		border-spacing: 0 20px;
+		}
+		
+		
+    </style>
+</head>
+<body>
+    <header>
+		<img src = "30_blogillu-02 4 _2_ _1_.png" height = "250" style = "border-radius: 8px">
+		<table>
+			<tr>
+				<td>
+					<h1>Атлас профессий ПАО Северсталь</h1>
+				</td>
+				<td>
+					<img src = "Severstal_Logo_LAT_Red_RGB.png" alt = "Логотип ПАО Северсталь" class="logo">
+				</td>
+			</tr>
+		</table>
+		
+    </header>
+    
+    <section class = "intro">
+        <p>Добро пожаловать на сайт "Атлас профессий Северстали"! Здесь вы узнаете о разных профессиях компании. Выберите профессию из списка ниже, чтобы перейти на её страницу.</p>
+    </section>
+    
+    <section class="professions">
+        <!-- Ссылки на 20 страниц профессий (замените href на реальные пути к файлам, например, profession1.html) -->
+        <a href = "str/call1.1/steelmaker.html" class="profession-link" target = "_blank">Сталевар</a>
+        <a href = "str/call1.2/gornovoi.html" class="profession-link" target = "_blank">Горновой</a>
+		<a href = "str/call1.3/electrician.html" class="profession-link" target = "_blank">Электромонтёр</a>
+        <a href = "str/call2.1/turner.html" class="profession-link" target = "_blank">Токарь</a>
+        <a href = "str/call2.2/laboratory.html" class="profession-link" target = "_blank">Лаборант</a>
+        <a href = "str/call2.3/rollerman.html" class="profession-link" target = "_blank">Вальцовщик</a>
+        <a href = "str/call3.1/blaster.html" class="profession-link" target = "_blank">Взрывник</a>
+        <a href = "str/call3.2/smelter.html" class= "profession-link" target = "_blank">Плавильщик</a>
+		<a href = "str/call3.3/electrician.html" class="profession-link" target = "_blank">Электрик</a>
+		<a href = "str/call4.1/programmer.html" class="profession-link" target = "_blank">IT-специалист</a>
+		<a href = "str/call4.2/locksmithRepairman.html" class="profession-link" target = "_blank">Слесарь-ремонтник</a>
+        <a href = "str/call4.3/craneOperator.html" class="profession-link" target = "_blank">Машинист крана</a>
+        <a href = "str/call5.1/theOperatorOfTheControlPost.html" class="profession-link" target = "_blank">Оператор поста управления</a>
+        <a href = "str/call5.2/businessEconomicSecurityManager.html" class="profession-link" target = "_blank">Менеджер по управлению экономической безопасности бизнеса</a>
+        <a href = "str/call5.3/operatorOfTheControlPost.html" class="profession-link" target = "_blank">Оператор поста управления</a>
+		<a href = "str/call6.1/makerOfFillingAndRefractoryMixtures.html" class="profession-link" target = "_blank">Приготовитель заправочных огнеупорных смесей</a>
+		<a href = "str/call6.2/operatorCrane.html" class="profession-link" target = "_blank">Машинист крана металлургического производства</a>
+		<a href = "str/call6.3/hydraulicEquipmentSpecialist.html" class="profession-link" target = "_blank">Специалист по гидравлическому оборудованию</a>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 АНО "КодингЦентр" Череповец. Создано в рамках курса "Цифровая Северсталь для детей" при поддержке ПАО Северсталь</p>
+    </footer>
+</body>
+</html>
+
+
